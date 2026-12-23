@@ -1,0 +1,44 @@
+# Smoke run: boot, start a game with GPS and heart rate, page the faces,
+# open the pause menu, end a period, look at the summary, save.
+0      gps fix on
++0     hr 150
+3000   screenshot 01-main
++500   click R1
++6000  screenshot 02-shift
++0     click L2
++1000  screenshot 03-game
++0     click L2
++1000  screenshot 04-events
++0     click L2
++1000  screenshot 05-skate
++0     click L2
++1000  screenshot 06-status
++0     click L2
++500   click R1
++1500  screenshot 07-paused
++0     click L2
++700   screenshot 08-end-period
++0     click R1
++1500  screenshot 09-period-popup
++6000  screenshot 10-after-popup
++0     click L2
++300   click L2
++700   click R1
++1500  screenshot 11-summary
++0     click L2
++700   screenshot 12-summary-shifts
++0     click L2
++700   screenshot 13-summary-impacts
++0     click L2
++700   screenshot 14-summary-hr
++0     click L2
++700   screenshot 15-summary-skate
++0     click L2
++700   screenshot 16-summary-periods
++0     click R2
++1000  screenshot 17-back-to-menu
++0     click L2
++700   screenshot 18-save-selected
++0     hold R1 3000
++1500  screenshot 19-saved
++500   exit

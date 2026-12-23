@@ -1,0 +1,13 @@
+# Settings screen and the shift alert list, from version 1 settings (90 s).
+2000   click L2
++700   screenshot s1-main-settings
++0     click R1
++1000  screenshot s2-settings
++0     click R1
++1000  screenshot s3-alert-list
++0     click L2
++300   click L2
++700   screenshot s4-alert-120
++0     click R1
++3000  screenshot s5-saved
++500   exit
