@@ -68,7 +68,7 @@ target_compile_definitions(HockeySimulator PRIVATE
     ${UNA_SDK_DEFINES_SIMULATOR}
     ${UNA_SDK_DEFINES_GUI_LVGL}
     "LV_MEM_SIZE=(56U*1024U)"  # as in Hockey-CMake/CMakeLists.txt
-    APP_ID="378CAE4841BAA687"
+    APP_ID="C00EEB0883DE8BC0"
     DEV_ID="UNA Simulator"
     BUILD_VERSION="1.0.0-sim"
 )

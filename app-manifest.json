@@ -1,0 +1,21 @@
+{
+  "manifest_version": 1,
+  "type": ["activity"],
+  "name": "Hockey",
+  "icon": "icon.png",
+  "binary": "Hockey_1.7.0.uapp",
+  "appVersion": "1.7.0",
+  "minKernelVersion": "1.4.0",
+  "requiredHardware": ["ACCELEROMETER"],
+  "description": "Track your hockey games: shifts, ice and bench time, periods and overtime, heart rate and bench recovery, calories, falls, hits and shots, plus distance and speed with GPS on outdoor rinks. End a period by holding R1, and browse past games in History. Falls, hits and shots are estimates from wrist motion.",
+  "id": "C00EEB0883DE8BC0",
+  "supportsLaps": true,
+  "supportsDistance": true,
+  "supportsTrack": true,
+  "supportsHeartbeat": true,
+  "supportsElevation": false,
+  "supportsStep": false,
+  "supportsSpeed": "speed",
+  "customMeasures": [],
+  "stravaExport": false
+}
